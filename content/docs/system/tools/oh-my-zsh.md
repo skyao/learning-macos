@@ -9,4 +9,4 @@ description: >
 
 macos 下的 oh-my-zsh 和 ubuntu 下使用方式一致，参见：
 
-[安装配置zsh作为默认shell | Ubuntu Server学习笔记 (skyao.io)](https://skyao.io/learning-ubuntu-server/docs/installation/basic/zsh.html)
+[安装配置zsh作为默认shell | Ubuntu Server学习笔记 (skyao.net)](https://skyao.net/learning-ubuntu-server/docs/installation/basic/zsh/)
